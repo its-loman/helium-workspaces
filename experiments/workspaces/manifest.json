@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Helium Workspaces Prototype",
+  "version": "0.1.0",
+  "description": "Local workspace interaction prototype using native tab groups.",
+  "permissions": [
+    "tabGroups"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Workspaces"
+  }
+}
